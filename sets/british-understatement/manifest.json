@@ -1,0 +1,88 @@
+{
+  "id": "british-understatement",
+  "title": "British understatement",
+  "subtitle": "영국식 완곡 표현",
+  "lang": "en-GB",
+  "tracks": [
+    {
+      "id": "hook-1",
+      "label": "Hook 1",
+      "title": "Might means must",
+      "file": "Hook-1_might-means-must.mp3",
+      "duration": 67.7,
+      "bytes": 1084229,
+      "words": ["suggest", "might", "perhaps", "wonder"],
+      "mnemonic": "might means must",
+      "meaning_ko": "제안이 아니라 지시.",
+      "script": { "example": "", "lecture": "" }
+    },
+    {
+      "id": "hook-2",
+      "label": "Hook 2",
+      "title": "After respect comes reject",
+      "file": "Hook-2_after-respect-comes-reject.mp3",
+      "duration": 60.7,
+      "bytes": 971798,
+      "words": ["with respect", "I hear you", "I take your point"],
+      "mnemonic": "after respect comes reject",
+      "meaning_ko": "곧 반대가 나온다.",
+      "script": { "example": "", "lecture": "" }
+    },
+    {
+      "id": "hook-3",
+      "label": "Hook 3",
+      "title": "Small word, big problem",
+      "file": "Hook-3_small-word-big-problem.mp3",
+      "duration": 62.7,
+      "bytes": 1003563,
+      "words": ["a bit", "slightly", "minor", "not quite"],
+      "mnemonic": "small word, big problem",
+      "meaning_ko": "작게 말할수록 큰 문제.",
+      "script": { "example": "", "lecture": "" }
+    },
+    {
+      "id": "hook-4",
+      "label": "Hook 4",
+      "title": "Brave means dangerous",
+      "file": "Hook-4_brave-means-dangerous.mp3",
+      "duration": 58.0,
+      "bytes": 929584,
+      "words": ["brave", "ambitious", "interesting"],
+      "mnemonic": "brave means dangerous",
+      "meaning_ko": "칭찬이 아니라 경고.",
+      "script": { "example": "", "lecture": "" }
+    },
+    {
+      "id": "hook-5",
+      "label": "Hook 5",
+      "title": "Later means never",
+      "file": "Hook-5_later-means-never.mp3",
+      "duration": 59.6,
+      "bytes": 955079,
+      "words": ["bear in mind", "tricky", "offline", "park"],
+      "mnemonic": "later means never",
+      "meaning_ko": "완곡한 No.",
+      "script": { "example": "", "lecture": "" }
+    }
+  ],
+  "extras": [
+    {
+      "id": "full",
+      "label": "전체",
+      "title": "Hooks 1–5, full",
+      "file": "British-hooks_1-5_full.mp3",
+      "duration": 318.7,
+      "bytes": 5099563,
+      "note_ko": "훅 1–5를 2초 간격으로 이어 붙인 파일"
+    },
+    {
+      "id": "drill",
+      "label": "드릴",
+      "title": "Examples only",
+      "file": "British-hooks_drill_examples-only.mp3",
+      "duration": 58.1,
+      "bytes": 930838,
+      "note_ko": "예문만, 예문마다 5초 공백"
+    }
+  ]
+}

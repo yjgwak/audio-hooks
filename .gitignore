@@ -1,0 +1,12 @@
+# 원본 클립 오디오는 올리지 않는다(set.json만 커밋)
+clips/**/*.mp3
+clips/**/*.wav
+clips/**/*.aiff
+clips/**/*.m4a
+clips/**/*.flac
+
+# 비밀값과 로컬 설정
+.env
+.env.*
+.claude/
+.DS_Store

@@ -1,0 +1,26 @@
+{
+  "id": "my-new-set",
+  "title": "My new set",
+  "subtitle": "세트를 한 줄로 설명",
+  "file_prefix": "My-new-set",
+  "hooks": [
+    {
+      "slug": "might-means-must",
+      "title": "Might means must",
+      "words": ["suggest", "might", "perhaps", "wonder"],
+      "mnemonic": "might means must",
+      "meaning_ko": "제안이 아니라 지시.",
+      "example": { "file": "h1_example.mp3", "script": "예문 스크립트(영어)를 여기에" },
+      "lecture": { "file": "h1_lecture.mp3", "script": "강의 스크립트(영어)를 여기에. [short pause] 같은 태그는 화면에서 자동으로 지워진다." }
+    },
+    {
+      "slug": "second-hook",
+      "title": "Second hook",
+      "words": [],
+      "mnemonic": "",
+      "meaning_ko": "",
+      "example": { "file": "h2_example.mp3", "script": "" },
+      "lecture": { "file": "h2_lecture.mp3", "script": "" }
+    }
+  ]
+}
