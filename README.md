@@ -18,7 +18,7 @@ scripts/serve.py           로컬 확인용 서버
 1. `clips/<세트>/`에 훅별 예문 클립과 강의 클립을 넣고, `scripts/set.example.json`을 `clips/<세트>/set.json`으로 복사해 제목, 훅 단어, 스크립트, 뜻, 클립 파일 이름을 적는다.
 2. `scripts/build_set.sh clips/<세트>`를 실행한다. `sets/<세트>/`에 mp3와 `manifest.json`이 생기고 `sets/index.json`에 세트가 등록된다.
 3. `python3 scripts/serve.py`를 실행하고 `http://localhost:8000/?set=<세트>`에서 재생과 스크립트를 확인한다.
-4. `sets/` 변경분을 커밋하고 호스팅에 올린다.
+4. `git add sets clips && git commit -m "세트 추가: <세트>" && git push`로 올린다. 1~2분 뒤 https://yjgwak.github.io/audio-hooks/ 에 반영된다.
 5. 아이폰에서 페이지를 다시 열고 세트 선택에서 새 세트를 고른다.
 
 ## 병합 규격 (build_set.sh)
@@ -39,5 +39,7 @@ scripts/serve.py           로컬 확인용 서버
 
 ## 주의
 
+- 호스팅은 GitHub Pages다. 저장소 `yjgwak/audio-hooks`의 `main` 브랜치가 그대로 공개된다(저장소와 주소 모두 공개).
+- mp3가 들어간 푸시가 `HTTP 400`으로 실패하면 `git config http.postBuffer 157286400`을 한 번 실행하고 다시 푸시한다.
 - ElevenLabs API 키와 서명된 다운로드 주소는 이 폴더에 넣거나 커밋하지 않는다.
 - 원본 클립(`clips/` 안의 오디오)은 `.gitignore`로 저장소에서 빠진다. `set.json`만 커밋된다.
